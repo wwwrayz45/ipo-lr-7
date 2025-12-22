@@ -1,36 +1,36 @@
 [
   {
     "id": "1",
-    "name": "Toyota Camry",
-    "manufacturer": "Toyota",
+    "name": "Mersedes GLS",
+    "manufacturer": "Mersedes",
     "is_petrol": "True",
-    "tank_volume": "60"
+    "tank_volume": "90"
   },
   {
     "id": "2",
-    "name": "Golf(Mk8)",
-    "manufacturer": "Volkswagen",
+    "name": "BMW X7",
+    "manufacturer": "BMW",
     "is_petrol": "True",
-    "tank_volume": "50"
+    "tank_volume": "83"
   },
   {
     "id": "3",
-    "name": "Civic(XI)",
-    "manufacturer": "Honda",
+    "name": "Porshe Cayenne",
+    "manufacturer": "Porshe",
     "is_petrol": "True",
-    "tank_volume": "47"
+    "tank_volume": "75"
   },
   {
     "id": "4",
-    "name": "Leaf(e+)",
-    "manufacturer": "Nissan",
+    "name": "Tesla model X",
+    "manufacturer": "Tesla",
     "is_petrol": "False",
     "tank_volume": "-"
   },
   {
     "id": "5",
-    "name": "Bolt EV",
-    "manufacturer": "Chevrolet",
+    "name": "Hiphi z ",
+    "manufacturer": "Hiphi",
     "is_petrol": "False",
     "tank_volume": "-"
   }
