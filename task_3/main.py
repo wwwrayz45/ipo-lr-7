@@ -5,7 +5,7 @@ print("start code …")
 choice = 0
 filename = 'records.json'
 operations = 0
-with open("C:/Users/KovalSta_87/Desktop/ipo-lr-7/task_3/records.json", 'r+', encoding="utf-8") as file:
+with open("C:/Users/BudkoDar/Desktop/ipo-lr-7/task_3/records.json", 'r+', encoding="utf-8") as file:
     content = json.loads(file.read())
 
 while choice != 5 :
