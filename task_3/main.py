@@ -1,4 +1,4 @@
-#Ковалёв Стас Вариант 4
+#Будько ДарьяВариант 4
 import json
 import os
 print("start code …")
