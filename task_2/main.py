@@ -1,4 +1,4 @@
-#Ковалёв Стас Вариант 4
+#Будько Дарья Вариант 4
 import json
 print("start code …")
 with open ('dump.json', 'r', encoding="utf-8") as dump:
